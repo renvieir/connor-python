@@ -1,0 +1,22 @@
+{
+    "001": {
+        "name": "João Silva",
+        "grade": 8.5
+    },
+    "002": {
+        "name": "Maria Santos",
+        "grade": 9.2
+    },
+    "003": {
+        "name": "Pedro Oliveira",
+        "grade": 5.8
+    },
+    "004": {
+        "name": "Ana Costa",
+        "grade": 7.3
+    },
+    "007": {
+        "name": "Renato Pacheco Vieira",
+        "grade": 10.0
+    }
+}

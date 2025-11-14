@@ -1,0 +1,9 @@
+Este é um arquivo de exemplo para demonstrar operações de leitura e escrita de arquivos.
+
+O sistema pode:
+- Ler arquivos texto
+- Escrever arquivos texto
+- Ler e escrever JSON
+- Exportar relatórios
+
+Desenvolvido como projeto educacional em Python.
